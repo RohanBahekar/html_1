@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Flex Direction Practice</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            padding: 30px;
+        }
+
+        .container {
+            display: flex;
+            width: 500px;
+            height: 150px;
+            background-color: #e5e7eb;
+            padding: 15px;
+            margin-bottom: 30px;
+        }
+       .row{
+        flex-direction: row;
+       }
+       .row-reverse{
+        flex-direction: row-reverse;
+       }
+       .coloum{
+        flex-direction: column;
+       }
+       .coloum-reverse{
+        flex-direction: column-reverse;
+       }
+
+        .box {
+            width: 80px;
+            height: 80px;
+            background-color: #7c3aed;
+            color: white;
+            margin: 5px;
+            text-align: center;
+            padding: 25px;
+        }
+    </style>
+</head>
+<body>
+
+    <h2>Change the Direction</h2>
+
+    <h3>row — items appear 1, 2, 3, 4, 5 from left to right</h3>
+    <div class="container row">
+        <div class="box">1</div>
+        <div class="box">2</div>
+        <div class="box">3</div>
+        <div class="box">4</div>
+        <div class="box">5</div>
+    </div>
+
+    <h3>row-reverse — items appear 5, 4, 3, 2, 1 from left to right</h3>
+    <div class="container row-reverse">
+        <div class="box">1</div>
+        <div class="box">2</div>
+        <div class="box">3</div>
+        <div class="box">4</div>
+        <div class="box">5</div>
+    </div>
+
+    <h3>column — items appear 1, 2, 3, 4, 5 from top to bottom</h3>
+    <div class="container column">
+        <div class="box">1</div>
+        <div class="box">2</div>
+        <div class="box">3</div>
+        <div class="box">4</div>
+        <div class="box">5</div>
+    </div>
+
+    <h3>column-reverse — items appear 5, 4, 3, 2, 1 from top to bottom</h3>
+    <div class="container column-reverse">
+        <div class="box">1</div>
+        <div class="box">2</div>
+        <div class="box">3</div>
+        <div class="box">4</div>
+        <div class="box">5</div>
+    </div>
+
+    <script>
+    </script>
+</body>
+</html>
