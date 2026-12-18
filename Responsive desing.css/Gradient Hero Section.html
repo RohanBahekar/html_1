@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Gradient Hero Section</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #0f172a;
+        }
+
+        .hero {
+            min-height: 100vh;
+            padding: 80px clamp(24px, 8vw, 120px);
+            color: white;
+            background: linear-gradient(135deg, #312e81 0%, #7c3aed 48%, #ec4899 100%);
+            display: flex;
+            align-items: center;
+            position: relative;
+            overflow: hidden;
+            box-sizing: border-box;
+        }
+
+        .hero-content {
+            max-width: 650px;
+            position: relative;
+            z-index: 1;
+        }
+
+        .hero h1 {
+            font-size: clamp(42px, 7vw, 72px);
+            line-height: 1.05;
+            margin: 0 0 24px;
+            text-shadow: 0 2px 12px rgba(15, 23, 42, 0.35);
+            
+        }
+
+        .hero p {
+            max-width: 560px;
+            font-size: clamp(18px, 2vw, 22px);
+            line-height: 1.6;
+            margin: 0 0 32px;
+            color: #f8fafc;
+        }
+
+        .hero button {
+            padding: 16px 32px;
+            border: none;
+            border-radius: 999px;
+            background: linear-gradient(to right, #facc15, #fb923c);
+            color: #1e1b4b;
+            font-size: 16px;
+            font-weight: 700;
+            cursor: pointer;
+            box-shadow: 0 10px 30px rgba(15, 23, 42, 0.25);
+        }
+
+        .circle {
+            width: clamp(180px, 25vw, 320px);
+            height: clamp(180px, 25vw, 320px);
+            border-radius: 50%;
+            background: radial-gradient(circle at 35% 30%, #fef3c7 0%, #f97316 35%, #be123c 70%, #581c87 100%);
+            position: absolute;
+            right: clamp(-90px, -4vw, -30px);
+            top: 50%;
+            transform: translateY(-50%);
+            opacity: 0.9;
+            box-shadow: 0 20px 60px rgba(15, 23, 42, 0.35);
+        }
+
+        @media (max-width: 700px) {
+            .hero {
+                align-items: flex-start;
+                padding-top: 96px;
+            }
+
+            .circle {
+                right: -80px;
+                top: auto;
+                bottom: -70px;
+                transform: none;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <section class="hero">
+
+        <div class="hero-content">
+            <h1>Build Something Amazing</h1>
+
+            <p>
+                Discover new possibilities with modern web development.
+            </p>
+
+            <button>Get Started</button>
+        </div>
+
+        <div class="circle"></div>
+
+    </section>
+
+</body>
+</html>
