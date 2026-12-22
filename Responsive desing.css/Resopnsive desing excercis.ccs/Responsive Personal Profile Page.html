@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Personal Profile</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            min-height: 100vh;
+            margin: 0;
+            padding: 24px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            overflow-x: hidden;
+            font-family: Arial, sans-serif;
+        }
+
+        .profile-card {
+            width: 600px;
+            max-width: 100%;
+            padding: 40px;
+            text-align: center;
+            border: 1px solid #ddd;
+            border-radius: 12px;
+            background: #fff;
+        }
+
+        .profile-card img {
+            max-width: 100%;
+            height: auto;
+            border-radius: 50%;
+        }
+
+        .profile-card h1 {
+            margin-bottom: 8px;
+            font-size: 2rem;
+        }
+
+        .role {
+            margin-top: 0;
+            color: #555;
+            font-size: 1.1rem;
+        }
+
+        .description {
+            line-height: 1.5;
+        }
+
+        .skills {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 8px;
+            margin: 24px 0;
+        }
+
+        .skills span {
+            padding: 6px 12px;
+            border-radius: 999px;
+            background: #eee;
+        }
+
+        button {
+            padding: 10px 20px;
+            border: 0;
+            border-radius: 6px;
+            cursor:pointer;
+        }
+
+        @media (max-width: 767px) {
+            body {
+                padding: 16px;
+            }
+
+            .profile-card {
+                width: 100%;
+                padding: 20px;
+            }
+
+            .profile-card h1 {
+                font-size: 1.5rem;
+            }
+
+            .role {
+                font-size: 1rem;
+            }
+
+            .description {
+                font-size: 0.95rem;
+            }
+
+            .skills {
+                margin: 18px 0;
+            }
+
+            .skills span {
+                padding: 5px 10px;
+                font-size: 0.9rem;
+            }
+
+            button {
+                padding: 8px 16px;
+                font-size: 0.95rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="profile-card">
+        <img src="https://placehold.co/150" alt="Profile">
+
+        <h1>Alex Johnson</h1>
+        <p class="role">Frontend Developer</p>
+
+        <p class="description">
+            I enjoy building websites and learning new technologies.
+        </p>
+
+        <div class="skills">
+            <span>HTML</span>
+            <span>CSS</span>
+            <span>JavaScript</span>
+        </div>
+
+        <button>Contact Me</button>
+    </div>
+
+</body>
+</html>
